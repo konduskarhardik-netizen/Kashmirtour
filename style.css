@@ -1,0 +1,59 @@
+body
+{
+    font-family: Arial;
+    margin: 0;
+    background: #f8f8ff;
+}
+
+header
+{
+    background: #2e3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a
+{
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero
+{
+    background: url("../images/k1.jpg");
+    background-size: cover;
+    color: white;
+    padding: 80px;
+    text-align: center;
+}
+
+.about
+{
+    padding: 40px;
+    text-align: center;
+}
+
+.place
+{
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 0 10px gray;
+}
+
+.gallery
+{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+}
+
+.gallery img
+{
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
